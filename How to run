@@ -1,0 +1,4 @@
+python scripts/generate_data.py
+python scripts/integrate_data.py
+python scripts/compute_indices.py
+python scripts/visualize_results.py
